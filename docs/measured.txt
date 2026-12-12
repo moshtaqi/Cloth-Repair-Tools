@@ -1,0 +1,22 @@
+
+COLLIDER  points buried in another part
+  as posed                          280
+  Repair Collider, from an SDF      280
+  Repair Collider                     0
+
+PANTS ON BODY                     inside  crossing  sharp edges  self-crossings
+  as deformed                       337       240           32               0
+  Ray SOP, nearest point              0        21          124              21
+  VDB, out along the gradient       343       236           35               0
+  Repair Cloth on Body                0         0           32               0
+
+TANK TOP OVER PANTS               edges crossing  self-crossings
+  as deformed                               210               0
+  after all four nodes                        0               0
+  tank top points inside the body 347 -> 0
+
+TIME on one frame
+  repair_collider           50240 points  0.8 s
+  add_cloth_folds           29366 points  0.1 s
+  repair_tanktop_on_body    29366 points  0.2 s
+  repair_cloth_layers       12791 points  0.6 s
